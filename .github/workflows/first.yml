@@ -69,4 +69,4 @@ jobs:
               run: npm install --g vercel
 
             - name: "Deploy to Vercel" 
-              run: vercel deploy dist--prod --yes --token="${{ secrets.REACT_APP }}"
+              run: vercel deploy dist --prod --yes --token="${{ secrets.REACT_APP }}"
